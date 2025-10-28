@@ -1,0 +1,94 @@
+[
+  {
+    "application": {
+      "applicantId": "APP_001",
+      "requestedAmount": 250000,
+      "annualIncome": 85000,
+      "monthlyDebt": 2100,
+      "creditScore": 690,
+      "employmentMonths": 18,
+      "isFirstTimeBuyer": false,
+      "isSelfEmployed": false
+    },
+    "decision": {
+      "decision": "APPROVED",
+      "reasoning": "Credit score of 690 qualifies for medium-risk tier. DTI calculated at 29.65% (below 30% limit). Employment history of 18 months meets the 18-month requirement. First-time buyer status not applicable. Annual income is above $35,000.",
+      "riskLevel": "medium",
+      "appliedRules": [
+        "Credit Score 650-719 qualifies for Tier 2 - MEDIUM RISK",
+        "Debt-to-Income ratio must be below 30%",
+        "Minimum Annual Income: $35,000",
+        "Medium-risk applicants: 18 months continuous employment"
+      ]
+    }
+  },
+  {
+    "application": {
+      "applicantId": "APP_002",
+      "requestedAmount": 350000,
+      "annualIncome": 45000,
+      "monthlyDebt": 1200,
+      "creditScore": 750,
+      "employmentMonths": 24,
+      "isFirstTimeBuyer": true,
+      "isSelfEmployed": false
+    },
+    "decision": {
+      "decision": "APPROVED",
+      "reasoning": "Credit score of 750 qualifies for Tier 1 (Low Risk). The loan amount of $350,000 is within the Tier 1 maximum of $500,000. The applicant's DTI is 32.00%, which is below the 40% limit for Tier 1. Employment history of 24 months meets the minimum 12-month requirement for Tier 1. First-time homebuyer status adds 5% leniency to DTI limits, but is not needed in this case.",
+      "riskLevel": "low",
+      "appliedRules": [
+        "Credit Score >= 720",
+        "Debt-to-Income ratio must be below 40%",
+        "Maximum loan amount: Up to $500,000",
+        "Minimum Annual Income: $35,000",
+        "Standard applicants: 12 months continuous employment"
+      ]
+    }
+  },
+  {
+    "application": {
+      "applicantId": "APP_003",
+      "requestedAmount": 500000,
+      "annualIncome": 120000,
+      "monthlyDebt": 4000,
+      "creditScore": 680,
+      "employmentMonths": 8,
+      "isFirstTimeBuyer": false,
+      "isSelfEmployed": true
+    },
+    "decision": {
+      "decision": "denied",
+      "reasoning": "The applicant's credit score of 680 places them in the Medium Risk Tier, which requires a minimum of 18 months of employment history. The applicant only has 8 months of employment history, which does not meet the policy requirements. Additionally, as a self-employed applicant, they require 24 months of business operation history, which is not met.",
+      "riskLevel": "medium",
+      "appliedRules": [
+        "SECTION 1: CREDIT SCORE REQUIREMENTS",
+        "SECTION 2: INCOME REQUIREMENTS",
+        "SECTION 5: AUTOMATIC DENIAL CRITERIA"
+      ]
+    }
+  },
+  {
+    "application": {
+      "applicantId": "APP_004",
+      "requestedAmount": 150000,
+      "annualIncome": 100000,
+      "monthlyDebt": 2500,
+      "creditScore": 730,
+      "employmentMonths": 36,
+      "isFirstTimeBuyer": false,
+      "isSelfEmployed": false
+    },
+    "decision": {
+      "decision": "APPROVED",
+      "reasoning": "Credit score of 730 qualifies for the low-risk tier. DTI is calculated at 30.00%, which is below the 40% limit for the low-risk tier. Employment history of 36 months meets the 12-month requirement. First-time buyer status is not applicable.",
+      "riskLevel": "low",
+      "appliedRules": [
+        "Credit Score >= 720",
+        "Debt-to-Income ratio must be below 40%",
+        "Minimum Annual Income: $35,000",
+        "Standard applicants: 12 months continuous employment"
+      ]
+    }
+  }
+]

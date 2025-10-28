@@ -1,0 +1,5 @@
+pdfplumber
+google-generativeai
+python-dotenv
+pydantic
+pytest

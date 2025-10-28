@@ -1,0 +1,42 @@
+[
+  {
+    "applicantId": "APP_001",
+    "requestedAmount": 250000,
+    "annualIncome": 85000,
+    "monthlyDebt": 2100,
+    "creditScore": 690,
+    "employmentMonths": 18,
+    "isFirstTimeBuyer": false,
+    "isSelfEmployed": false
+  },
+  {
+    "applicantId": "APP_002",
+    "requestedAmount": 350000,
+    "annualIncome": 45000,
+    "monthlyDebt": 1200,
+    "creditScore": 750,
+    "employmentMonths": 24,
+    "isFirstTimeBuyer": true,
+    "isSelfEmployed": false
+  },
+  {
+    "applicantId": "APP_003",
+    "requestedAmount": 500000,
+    "annualIncome": 120000,
+    "monthlyDebt": 4000,
+    "creditScore": 680,
+    "employmentMonths": 8,
+    "isFirstTimeBuyer": false,
+    "isSelfEmployed": true
+  },
+  {
+    "applicantId": "APP_004",
+    "requestedAmount": 150000,
+    "annualIncome": 100000,
+    "monthlyDebt": 2500,
+    "creditScore": 730,
+    "employmentMonths": 36,
+    "isFirstTimeBuyer": false,
+    "isSelfEmployed": false
+  }
+]

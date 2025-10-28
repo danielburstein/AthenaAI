@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Output files
+*.json.bak
+decision_output.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PDFs (keep policy but ignore generated)
+# loan_policy.pdf is tracked
